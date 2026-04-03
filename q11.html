@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       <button type="submit" id="b1">submit</button>
+    name<input type="text" placeholder="enter data" id="name">
+    email <input type="email" placeholder="enter email" id="email">
+    password <input type="text" placeholder="enter password" id="passwprd">
+<script>
+    const b1=document.getElementById("b1")
+    b1.addEventListener("click",()=>{
+ const name=document.getElementById("name").value
+    const namereg=/^[A-Za-z\s]+$/
+    const email=document.getElementById("email").value
+    const emailreg=/[^|@]+@[^|@]+\.com[^|@]/
+    const password=document.getElementById("password").value
+    const passwordreg=/^(0-9)[A-Z a-z]+@/
+    })
+    if (!name.test(name)) {
+        alert("enter only alphabets")
+    }
+    if(!email.test(email)){
+        alert("enter in proper format")
+    }
+    if (!password.test(password)) {
+        alert("lenght(8,)")
+    }
+    else {
+        alert("successfull")
+    }
+   localStorage(name,email,password)
+</script>
+</body>
+</html>
